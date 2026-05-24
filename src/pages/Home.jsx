@@ -17,7 +17,7 @@ import {AddToPaste,UpdateToPaste} from '../pasteSlice.js'
             setTitle(pastes[pastetoedit].Title)
             setValue(pastes[pastetoedit].content)
         }
-    }
+    },[pasteId]
 
     )
     function createPaste(){
